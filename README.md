@@ -5,6 +5,31 @@ notification first, a prominent warning later, and can end the call after a coun
 
 It needs only Python 3.10+ on Windows; there are no third-party runtime dependencies.
 
+## Screenshots
+
+The popups are real captures placed on a drawn desktop to show where they appear.
+
+During a call a timer sits in the bottom-right corner, above the taskbar:
+
+![Timer in the corner of the desktop](docs/images/desktop-timer.png)
+
+It is green at first, orange from the notification threshold and red from the warning threshold. While
+orange or red its frame moves.
+
+![Green timer](docs/images/timer-green.png) ![Orange timer](docs/images/timer-orange.png) ![Red timer](docs/images/timer-red.png)
+
+On a long call a warning appears in the middle of the screen:
+
+![Warning in the middle of the desktop](docs/images/desktop-warning.png)
+
+Before the call is ended, a countdown offers to extend or keep the call:
+
+![Hang-up countdown in the middle of the desktop](docs/images/desktop-countdown.png)
+
+The settings window:
+
+![Settings window](docs/images/settings.png)
+
 ## How it works
 
 1. **Detection.** The tool asks Windows (WASAPI audio sessions) which apps are recording audio. While
